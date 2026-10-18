@@ -1,0 +1,29 @@
+# Virtual environments, local artifacts, caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.env.*
+.DS_Store
+
+# Excel files may contain personal / institutional data.
+# Keep all sample data synthetic unless expressly approved.
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+*.csv
+*.tsv
+*.zip
+*.log
+~$*
+
+# Reports and exports
+exports/
+output/
+outputs/
+relatorios/
+resultados/
